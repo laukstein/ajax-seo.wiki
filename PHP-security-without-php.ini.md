@@ -1,4 +1,4 @@
-If you can't apply [recommended php.ini](/laukstein/ajax-seo/blob/master/config/php.ini) setting to your server, the alternative way to do is to add this lines in [root .htaccess](/laukstein/ajax-seo/blob/master/.htaccess)
+If you can't apply [recommended php.ini](/../../blob/master/config/php.ini) setting to your server, the alternative way to do is to add this lines in [root .htaccess](../../blob/master/.htaccess)
 
 ```
 # Security
