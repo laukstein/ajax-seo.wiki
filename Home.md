@@ -1,1 +1,0 @@
-* Lowercase URL [without Apache `RewriteMap`](https://github.com/laukstein/ajax-seo/wiki/Lowercase-URL)
