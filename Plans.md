@@ -1,7 +1,7 @@
 ## Install steps
 1. Large icon, title, subtitle and single Install button
 2. Install form
-   * Add checkbox for option to avoid "DROP TABLE IF EXISTS"
+   * ~~Add checkbox for option to avoid "DROP TABLE IF EXISTS"~~
    * Debug mode with explained options
         * Modify debug mode IPs
 3. Define admin email, check `mailto()` and send send congratulation email after sucessful intallation
