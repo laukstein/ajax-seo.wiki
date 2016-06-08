@@ -1,0 +1,1 @@
+Ajax SEO is crawlable webapp framework for outstanding UX <https://lab.laukstein.com/ajax-seo>
