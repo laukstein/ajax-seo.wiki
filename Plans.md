@@ -4,7 +4,7 @@
    * ~~Add checkbox for option to avoid "DROP TABLE IF EXISTS"~~
    * Debug mode with explained options
         * Modify debug mode IPs
-3. Define admin email, check `mailto()` and send send congratulation email after sucessful intallation
+3. Define admin email, ~~check `mailto()`~~ use Mailgun API to send congratulation email after successful International
 
 ## After installed
 1. When lost database connection, send automatic error report to admin email
